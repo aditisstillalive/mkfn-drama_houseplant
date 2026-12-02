@@ -5,7 +5,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "Day 34, no water. Yesterday you watered the plastic fern. I have three leaves left and I'm spending one on this note.";
+  "Day 34, no water. You watered the plastic fern twice. I'm down to three leaves, and I'm writing this on one of them.";
 
 const MAX_CHARS = 140;
 
